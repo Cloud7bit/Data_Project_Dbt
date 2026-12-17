@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local dbt profiles and Airflow environment
+profiles.yml
+Airflow/.env
+
+# Runtime logs
+/Airflow/logs/
+/logs/

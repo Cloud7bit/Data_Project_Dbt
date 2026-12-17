@@ -1,0 +1,6 @@
+{
+    "dbt.perspectiveTheme": "Monokai",
+    "dbt.queryLimit": 100,
+    "python.terminal.useEnvFile": true,
+    "dbt.allowListFolders": ["walmart_project"]
+}
